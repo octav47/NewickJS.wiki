@@ -40,5 +40,3 @@ Returns object
     }]
 }
 ```
-
-
