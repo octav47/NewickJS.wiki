@@ -1,5 +1,3 @@
-## Newick.parse
-
 _Parse Newick string into tree-object_
 
 public static method
