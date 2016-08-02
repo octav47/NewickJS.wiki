@@ -8,6 +8,7 @@ public static method
 Newick.map(tree, callback)
 ```
 * _tree_ - string or parsed object
+* _callback_ - function (node)
 
 ```js
 var tree = Newick.parse('(A:0.1,B:0.2,(C:0.3,D:0.4)E:0.5)F');
