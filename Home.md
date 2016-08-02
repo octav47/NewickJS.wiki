@@ -1,7 +1,7 @@
 ## Installation
 
-* [[node|install.node]]
-* [[browser|install.browser]]
+* [[node|Node installation]]
+* [[browser|Browser installation]]
 
 ## NewickJS methods
 
