@@ -1,3 +1,8 @@
+## Installation
+
+* [[node|install.node]]
+* [[browser|install.browser]]
+
 ## NewickJS methods
 
 ### Public:
