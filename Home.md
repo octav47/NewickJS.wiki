@@ -1,16 +1,16 @@
-NewickJS methods
+## NewickJS methods
 
-Public:
+### Public:
 
-[[parse|Newick.parse]]
-[[dfs|Newick.dfs]]
-[[getRoot|Newick.getRoot]]
-[[map|Newick.map]]
-[[normalize|Newick.normalize]]
-[[serialize|Newick.serialize]]
+* [[parse|Newick.parse]]
+* [[dfs|Newick.dfs]]
+* [[getRoot|Newick.getRoot]]
+* [[map|Newick.map]]
+* [[normalize|Newick.normalize]]
+* [[serialize|Newick.serialize]]
 
-Private:
+### Private:
 
-[[cast|private.cast]]
-[[getRoot|private.getRoot]]
-[[serialize|private.serialize]]
+* [[cast|private.cast]]
+* [[getRoot|private.getRoot]]
+* [[serialize|private.serialize]]
