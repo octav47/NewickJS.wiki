@@ -1,1 +1,3 @@
-Welcome to the NewickJS wiki!
+NewickJS methods:
+
+[parse]
