@@ -5,7 +5,12 @@ public method
 ***
 
 ```js
-newick.dfs()
+var data = newick.dfs();
+```
+
+```js
+var tree = new Newick('(A:0.1,B:0.2,(C:0.3,D:0.4)E:0.5)F');
+var data = newick.dfs();
 ```
 
 Returns object
@@ -23,14 +28,13 @@ Returns object
 ***
 
 ```js
-Newick.dfs(tree, nodeCallback)
+var data = newick.dfs(nodeCallback);
 ```
-* _tree_ - string or parsed object
 * _nodeCallback_ - function (node)
 
 ```js
-var tree = Newick.parse('(A:0.1,B:0.2,(C:0.3,D:0.4)E:0.5)F');
-var data = Newick.dfs(tree, function (e) {
+var tree = new Newick('(A:0.1,B:0.2,(C:0.3,D:0.4)E:0.5)F');
+var data = newick.dfs(function (e) {
   e.length *= 10;
   return e;
 });
