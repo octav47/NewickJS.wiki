@@ -1,24 +1,22 @@
 _Iterates tree's nodes and applies callback for each node_
 
-_Alias for newick.dfs(callback)_
-
 public method
 
 ```js
-var data = newick.map(callback);
+newick.map(callback);
 ```
 * _callback_ - function (node)
 
 ```js
 var tree = new Newick('(A:0.1,B:0.2,(C:0.3,D:0.4)E:0.5)F');
-var data = newick.map(tree, function (e) {
+newick.map(tree, function (e) {
   e *= 10;
   e.name += ' mapped';
   return e;
-})
+});
 ```
 
-Returns object
+Returns nothins, tree data becomes
 
 ```js
 {
