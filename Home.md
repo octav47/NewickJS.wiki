@@ -5,7 +5,18 @@
 
 ## NewickJS methods
 
+### Constructor
+`var newick = new Newick(data);`
+
 ### Public:
+
+* [[dfs|public.dfs]]
+* [[getRoot|public.getRoot]]
+* [[map|public.map]]
+* [[normalize|public.normalize]]
+* [[serialize|public.serialize]]
+
+### Public Static:
 
 * [[parse|Newick.parse]]
 * [[dfs|Newick.dfs]]
