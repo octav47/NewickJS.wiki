@@ -16,7 +16,7 @@ var mappedTree = Newick.map(tree, function (e) {
   e *= 10;
   e.name += ' mapped';
   return e;
-})
+});
 ```
 
 Returns object
