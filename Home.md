@@ -6,7 +6,7 @@
 ## NewickJS methods
 
 ### Constructor
-`var newick = new Newick(data);`
+* [[constructor]]
 
 ### Public:
 
