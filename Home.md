@@ -10,12 +10,12 @@
 
 ### Public:
 
-* [[getRoot|public.getRoot]]
+* [[getRoot|public.getRoot]] (not implemented)
 * [[getData|public.getData]]
 * [[dfs|public.dfs]]
 * [[map|public.map]]
-* [[normalize|public.normalize]]
-* [[serialize|public.serialize]]
+* [[normalize|public.normalize]] (not documented)
+* [[serialize|public.serialize]] (not documented)
 
 ### Public Static:
 
