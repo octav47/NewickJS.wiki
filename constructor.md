@@ -4,8 +4,9 @@ var newick = new Newick(data);
 
 public methods are:
 
-* [[dfs|public.dfs]]
 * [[getRoot|public.getRoot]]
+* [[getData|public.getData]]
+* [[dfs|public.dfs]]
 * [[map|public.map]]
 * [[normalize|public.normalize]]
 * [[serialize|public.serialize]]
