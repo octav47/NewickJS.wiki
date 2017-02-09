@@ -10,6 +10,7 @@
 
 ### Public:
 
+* [[getRoot|public.getRoot]]
 * [[getData|public.getData]]
 * [[dfs|public.dfs]]
 * [[map|public.map]]
