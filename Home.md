@@ -10,8 +10,8 @@
 
 ### Public:
 
-* [[getRoot|public.getRoot]] (not implemented)
-* [[getData|public.getData]]
+* [[getRoot|public.getRoot]]
+* [[getData|public.getData]] (not implemented)
 * [[dfs|public.dfs]]
 * [[map|public.map]]
 * [[normalize|public.normalize]] (not documented)
