@@ -10,8 +10,8 @@
 
 ### Public:
 
+* [[getData|public.getData]]
 * [[dfs|public.dfs]]
-* [[getRoot|public.getRoot]]
 * [[map|public.map]]
 * [[normalize|public.normalize]]
 * [[serialize|public.serialize]]
