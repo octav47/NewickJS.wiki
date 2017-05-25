@@ -16,6 +16,7 @@
 * [[map|public.map]]
 * [[normalize|public.normalize]] (not documented)
 * [[serialize|public.serialize]] (not documented)
+* [[equal|public.equal]]
 
 ### Public Static:
 
@@ -25,6 +26,7 @@
 * [[map|Newick.map]]
 * [[normalize|Newick.normalize]]
 * [[serialize|Newick.serialize]]
+* [[equals|Newick.equals]]
 
 ### Private:
 
