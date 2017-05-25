@@ -10,3 +10,4 @@ public methods are:
 * [[map|public.map]]
 * [[normalize|public.normalize]]
 * [[serialize|public.serialize]]
+* [[equal|public.equal]]
