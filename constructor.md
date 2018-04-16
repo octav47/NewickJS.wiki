@@ -1,4 +1,8 @@
-var newick = new Newick(data);
+```js
+import { Newick } from 'newick'
+
+const newick = new Newick(data)
+```
 
 * data — newick-string or object
 
