@@ -1,15 +1,15 @@
 _Returns normalized tree in [0; 1]_
 
-public static method
-
 ```js
-Newick.normalize(tree)
+import { NewickTools } from 'newick'
+
+NewickTools.normalize(tree)
 ```
 * _tree_ - string or parsed object
 
 ```js
-var tree = Newick.parse('(A:5,B:20)F;');
-var normalizedTree = Newick.normalize(tree)
+var tree = NewickTools.parse('(A:5,B:20)F;');
+var normalizedTree = NewickTools.normalize(tree)
 ```
 
 Returns object
