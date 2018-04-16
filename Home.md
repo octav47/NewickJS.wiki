@@ -19,6 +19,10 @@
 
 ### NewickTools:
 
+```js
+import { NewickTools } from 'newick'
+```
+
 * [[parse|Newick.parse]]
 * [[dfs|Newick.dfs]]
 * [[getRoot|Newick.getRoot]]
