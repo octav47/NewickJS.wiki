@@ -23,13 +23,13 @@
 import { NewickTools } from 'newick'
 ```
 
-* [[parse|Newick.parse]]
-* [[dfs|Newick.dfs]]
-* [[getRoot|Newick.getRoot]]
-* [[map|Newick.map]]
-* [[normalize|Newick.normalize]]
-* [[serialize|Newick.serialize]]
-* [[equals|Newick.equals]]
+* [[parse|NewickTools.parse]]
+* [[dfs|NewickTools.dfs]]
+* [[getRoot|NewickTools.getRoot]]
+* [[map|NewickTools.map]]
+* [[normalize|NewickTools.normalize]]
+* [[serialize|NewickTools.serialize]]
+* [[equals|NewickTools.equals]]
 
 ### Private:
 
