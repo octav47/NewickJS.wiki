@@ -3,12 +3,14 @@ _Parse Newick string into tree-object_
 public static method
 
 ```js
-Newick.parse(s)
+import { NewickTools } from 'newick'
+
+NewickTools.parse(s)
 ```
 * _s_ - string
 
 ```js
-var tree = Newick.parse('(A:0.1,B:0.2,(C:0.3,D:0.4)E:0.5)F');
+var tree = NewickTools.parse('(A:0.1,B:0.2,(C:0.3,D:0.4)E:0.5)F');
 ```
 
 Returns object
