@@ -1,14 +1,13 @@
 ## Installation
 
 * [[node|Node installation]]
-* [[browser|Browser installation]]
 
 ## NewickJS methods
 
 ### Constructor
 * [[constructor]]
 
-### Public:
+### Methods:
 
 * [[getRoot|public.getRoot]]
 * [[getData|public.getData]] (not implemented)
@@ -18,7 +17,7 @@
 * [[serialize|public.serialize]] (not documented)
 * [[equal|public.equal]]
 
-### Public Static:
+### NewickTools:
 
 * [[parse|Newick.parse]]
 * [[dfs|Newick.dfs]]
