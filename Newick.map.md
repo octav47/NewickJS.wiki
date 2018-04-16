@@ -2,8 +2,6 @@ _Iterates tree's nodes and applies callback for each node_
 
 _Alias for NewickTools.dfs(tree, callback)_
 
-public static method
-
 ```js
 import { NewickTools } from 'newick'
 
