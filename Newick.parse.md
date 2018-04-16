@@ -1,7 +1,5 @@
 _Parse Newick string into tree-object_
 
-public static method
-
 ```js
 import { NewickTools } from 'newick'
 
