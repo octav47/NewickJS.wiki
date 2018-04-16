@@ -2,7 +2,7 @@ _Returns nodes data_
 ***
 
 ```js
-import { NewickTools } from '
+import { NewickTools } from 'newick'
 
 NewickTools.dfs(tree)
 ```
